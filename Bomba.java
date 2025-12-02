@@ -1,3 +1,5 @@
+package tartaruga;
+
 public class Bomba extends Obstaculo {
     public static final String SIMBOLO = Robo.ANSI_RED + "B" + Robo.ANSI_RESET;
 

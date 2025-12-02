@@ -2,6 +2,8 @@
  4) Crie uma classe abstrata Osbtaculo que possui como atributo um id e o método
  abstrato bater.
  */
+package tartaruga;
+
 public abstract class Obstaculo {
     private final int id;
     private final int x;

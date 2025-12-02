@@ -1,8 +1,9 @@
+package tartaruga;
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 import java.util.concurrent.TimeUnit;
-
 
 public class Tabuleiro {
     public static final int AREA_TABULEIRO = 4;

@@ -1,6 +1,8 @@
 /**
  * 4) Rocha: o método bater faz o robô voltar para a posição anterior.
  */
+package tartaruga;
+
 public class Rocha extends Obstaculo {
     public static final String SIMBOLO = Robo.ANSI_YELLOW + "P" + Robo.ANSI_RESET;
 

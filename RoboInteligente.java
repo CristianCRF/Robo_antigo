@@ -1,3 +1,5 @@
+package tartaruga;
+
 import java.util.Random;
 // o movimento aleatorio foi removido, era só sobrescrever o movimento 
 
